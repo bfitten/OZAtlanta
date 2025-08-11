@@ -1,0 +1,49 @@
+# Opportunity Zones: A Lasting Economic Development Tool?
+
+**Author:** Benji Fitten  
+**Instructor:** Dr. Drummond  
+**Course:** Socioeconomic GIS  
+**Date:** August 8, 2025  
+
+---
+
+## Introduction
+
+Opportunity Zones were developed in 2017 with the Tax Cuts and Jobs Act, aiming to revitalize economically distressed rural and urban census tracts. The policy intends to:
+
+> “spur economic growth in low-income communities by allowing investors to defer federal taxes by taking capital gains from other investments and investing in these designated areas.”  
+> — [Georgia Department of Community Affairs](https://dca.georgia.gov/financing-tools/incentives/federal-opportunity-zones)
+
+The policy expects a trickle-down or spillover effect from tax deferment to spur economic revitalization of communities ([Eldar 1402](https://www.brookings.edu/wp-content/uploads/2021/01/Eldar-Garber.pdf); Sage 2).
+
+---
+
+## Policy Overview
+
+Opportunity Zones’ policy is twofold:
+
+1. OZs are a ten-year program with census tracts chosen by the governor of each state.
+2. OZ eligibility requires that a census tract be low-income or contiguous with another OZ ([Eldar 1404](https://www.brookings.edu/wp-content/uploads/2021/01/Eldar-Garber.pdf)).
+
+Once established, OZs offer three tax incentives for investors who invest capital gains into a Qualified Opportunity Fund (QOF):
+
+- **Temporary tax deferral** on unrealized capital gains until the OZ investment sells or 12/31/2026, whichever is earlier ([Eldar 1404](https://www.brookings.edu/wp-content/uploads/2021/01/Eldar-Garber.pdf); HUD).
+- **Basis increase**: If an investment is held for 5 or 7 years, the taxable amount is reduced by 10% or 15%.
+- **Exclusion**: If held for 10 years, tax on any additional capital gains is eliminated.
+
+---
+
+## Geography
+
+Using Atlanta as a case study, an initial exploratory analysis visualized that OZ community selection was nonrandom.
+
+- **Map 1**: OZ locations in Metro Atlanta.  
+  ![OZ Locations in Metro Atlanta](images/oz_locations.png)
+
+- **Map 2**: Hotspot Analysis of OZs in Atlanta’s MSA.  
+  ![Hotspot Analysis](images/hotspot_analysis.png)
+
+- **Map 3**: 2017 Poverty Status & Non-White Population in OZs.  
+  ![Poverty and Non-White Population](images/poverty_nonwhite.png)
+
+Findings show that OZs cluster in historic
